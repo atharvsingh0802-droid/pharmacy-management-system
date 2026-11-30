@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#FFF3E3">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prescriptions - Pharmacy Management System</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="sidebar">
+    <div class="logo">💊 Medi<span>Care</span></div>
+    <a href="dashboard.html">🏠 Dashboard</a>
+    <a href="medicines.html">💉 Medicines</a>
+    <a href="billing.html">🧾 Billing</a>
+    <a href="suppliers.html">🚚 Suppliers</a>
+    <a href="prescriptions.html" class="active">📋 Prescriptions</a>
+    <a href="reports.html">📊 Reports</a>
+    <a href="index.html" class="logout">🚪 Logout</a>
+  </div>
+
+  <div class="main">
+    <div class="topbar">
+      <div>
+        <h1>Prescriptions</h1>
+        <p>Keep record of patient prescriptions</p>
+      </div>
+      <div class="user" id="userBadge">👤 Admin</div>
+    </div>
+
+    <div class="card">
+      <h2>➕ Add Prescription</h2>
+      <div class="form-grid">
+        <div>
+          <label for="patName">Patient Name</label>
+          <input type="text" id="patName" placeholder="Patient name">
+        </div>
+        <div>
+          <label for="docName">Doctor Name</label>
+          <input type="text" id="docName" placeholder="Dr. ...">
+        </div>
+      </div>
+      <label for="presMeds">Medicines</label>
+      <textarea id="presMeds" rows="3" placeholder="Write medicines here"></textarea>
+      <button onclick="addPrescription()">Save Prescription</button>
+    </div>
+
+    <div class="card">
+      <h2>📋 Prescription Records</h2>
+      <table id="presTable">
+        <tr>
+          <th>Patient</th>
+          <th>Doctor</th>
+          <th>Medicines</th>
+          <th>Date</th>
+        </tr>
+        <tr>
+          <td>Rahul Sharma</td>
+          <td>Dr. Mehta</td>
+          <td>Paracetamol, Cetirizine</td>
+          <td>2026-11-14</td>
+        </tr>
+        <tr>
+          <td>Neha Gupta</td>
+          <td>Dr. Singh</td>
+          <td>Amoxicillin</td>
+          <td>2026-11-12</td>
+        </tr>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

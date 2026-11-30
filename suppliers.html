@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#FFF3E3">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suppliers - Pharmacy Management System</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="sidebar">
+    <div class="logo">💊 Medi<span>Care</span></div>
+    <a href="dashboard.html">🏠 Dashboard</a>
+    <a href="medicines.html">💉 Medicines</a>
+    <a href="billing.html">🧾 Billing</a>
+    <a href="suppliers.html" class="active">🚚 Suppliers</a>
+    <a href="prescriptions.html">📋 Prescriptions</a>
+    <a href="reports.html">📊 Reports</a>
+    <a href="index.html" class="logout">🚪 Logout</a>
+  </div>
+
+  <div class="main">
+    <div class="topbar">
+      <div>
+        <h1>Suppliers</h1>
+        <p>Manage suppliers and purchases</p>
+      </div>
+      <div class="user" id="userBadge">👤 Admin</div>
+    </div>
+
+    <div class="card">
+      <h2>➕ Add Supplier</h2>
+      <div class="form-grid">
+        <div>
+          <label for="supName">Supplier Name</label>
+          <input type="text" id="supName" placeholder="Company name">
+        </div>
+        <div>
+          <label for="supPhone">Phone</label>
+          <input type="text" id="supPhone" placeholder="10 digit number">
+        </div>
+        <div>
+          <label for="supCity">City</label>
+          <input type="text" id="supCity" placeholder="City">
+        </div>
+      </div>
+      <button onclick="addSupplier()">Add Supplier</button>
+    </div>
+
+    <div class="card">
+      <h2>🚚 Supplier List</h2>
+      <table id="supTable">
+        <tr>
+          <th>Supplier Name</th>
+          <th>Phone</th>
+          <th>City</th>
+          <th>Action</th>
+        </tr>
+        <tr>
+          <td>MediCare Distributors</td>
+          <td>9876543210</td>
+          <td>Delhi</td>
+          <td><button class="delete-btn" onclick="deleteRow(this)">Delete</button></td>
+        </tr>
+        <tr>
+          <td>HealthPlus Pharma</td>
+          <td>9123456780</td>
+          <td>Mumbai</td>
+          <td><button class="delete-btn" onclick="deleteRow(this)">Delete</button></td>
+        </tr>
+        <tr>
+          <td>LifeLine Suppliers</td>
+          <td>9988776655</td>
+          <td>Jaipur</td>
+          <td><button class="delete-btn" onclick="deleteRow(this)">Delete</button></td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>📦 Purchase Records</h2>
+      <div class="form-grid">
+        <div><label for="purSup">Supplier</label><select id="purSup"></select></div>
+        <div><label for="purMed">Medicine</label><select id="purMed"></select></div>
+        <div><label for="purQty">Quantity</label><input type="number" id="purQty" placeholder="0"></div>
+        <div><label for="purAmt">Amount (Rs)</label><input type="number" id="purAmt" placeholder="0"></div>
+      </div>
+      <button onclick="addPurchase()">Record Purchase</button>
+      <br><br>
+      <table id="purchTable">
+        <tr>
+          <th>Date</th>
+          <th>Supplier</th>
+          <th>Medicine</th>
+          <th>Quantity</th>
+          <th>Amount</th>
+        </tr>
+        <tr>
+          <td>2026-11-01</td>
+          <td>MediCare Distributors</td>
+          <td>Paracetamol 500mg</td>
+          <td>200</td>
+          <td>Rs 3,000</td>
+        </tr>
+        <tr>
+          <td>2026-11-05</td>
+          <td>HealthPlus Pharma</td>
+          <td>Cough Syrup</td>
+          <td>50</td>
+          <td>Rs 3,500</td>
+        </tr>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

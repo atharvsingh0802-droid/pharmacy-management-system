@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#FFF3E3">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register - Pharmacy Management System</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+
+  <div class="login-box">
+    <div class="icon">💊</div>
+    <h1>Create Account</h1>
+    <p class="sub">Register as pharmacy staff</p>
+
+    <form onsubmit="return register()">
+      <label for="fullname">Full Name</label>
+      <input type="text" id="fullname" placeholder="Enter your name">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter email">
+
+      <label for="role">Role</label>
+      <select id="role">
+        <option>Pharmacist</option>
+        <option>Staff</option>
+        <option>Admin</option>
+      </select>
+
+      <label for="regpass">Password</label>
+      <input type="password" id="regpass" placeholder="Enter password">
+
+      <button type="submit">Register</button>
+    </form>
+
+    <p class="bottom">Already have an account? <a href="index.html">Login</a></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

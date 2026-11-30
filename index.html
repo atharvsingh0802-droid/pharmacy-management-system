@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#FFF3E3">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login - Pharmacy Management System</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+
+  <div class="login-box">
+    <div class="icon">💊</div>
+    <h1>MediCare Pharmacy</h1>
+    <p class="sub">Login to your account</p>
+
+    <form onsubmit="return login()">
+      <label for="username">Username</label>
+      <input type="text" id="username" placeholder="Username or email" autocomplete="username">
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter password" autocomplete="current-password">
+
+      <button type="submit">Login</button>
+    </form>
+
+    <p class="bottom">New user? <a href="register.html">Register here</a></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

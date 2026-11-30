@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#FFF3E3">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Billing - Pharmacy Management System</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="sidebar">
+    <div class="logo">💊 Medi<span>Care</span></div>
+    <a href="dashboard.html">🏠 Dashboard</a>
+    <a href="medicines.html">💉 Medicines</a>
+    <a href="billing.html" class="active">🧾 Billing</a>
+    <a href="suppliers.html">🚚 Suppliers</a>
+    <a href="prescriptions.html">📋 Prescriptions</a>
+    <a href="reports.html">📊 Reports</a>
+    <a href="index.html" class="logout">🚪 Logout</a>
+  </div>
+
+  <div class="main">
+    <div class="topbar">
+      <div>
+        <h1>Billing</h1>
+        <p>Create a new sale and invoice</p>
+      </div>
+      <div class="user" id="userBadge">👤 Admin</div>
+    </div>
+
+    <div class="row">
+      <div class="card">
+        <h2>🛒 New Sale</h2>
+        <label for="custName">Customer Name</label>
+        <input type="text" id="custName" placeholder="Enter customer name">
+
+        <label for="billMed">Medicine</label>
+        <select id="billMed">
+          <option value="20">Paracetamol 500mg - Rs 20</option>
+          <option value="85">Amoxicillin 250mg - Rs 85</option>
+          <option value="95">Cough Syrup - Rs 95</option>
+          <option value="30">Cetirizine 10mg - Rs 30</option>
+          <option value="50">Vitamin C - Rs 50</option>
+        </select>
+
+        <label for="billQty">Quantity</label>
+        <input type="number" id="billQty" value="1">
+
+        <button onclick="generateBill()">Generate Invoice</button>
+      </div>
+
+      <div class="card">
+        <h2>🧾 Invoice</h2>
+        <p id="noInvoice" style="color:#a0aec0;">Invoice will appear here after you generate it.</p>
+
+        <div class="invoice" id="invoice">
+          <h3>INVOICE</h3>
+          <p><span>Customer</span> <span id="invCust"></span></p>
+          <p><span>Date</span> <span id="invDate"></span></p>
+          <p><span>Medicine</span> <span id="invMed"></span></p>
+          <p><span>Price</span> <span>Rs <span id="invPrice"></span></span></p>
+          <p><span>Quantity</span> <span id="invQty"></span></p>
+          <p class="total"><span>Total</span> <span>Rs <span id="invTotal"></span></span></p>
+          <button onclick="window.print()">🖨️ Print</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>📜 Sales History</h2>
+      <table id="salesTable"></table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

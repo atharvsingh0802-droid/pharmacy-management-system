@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#FFF3E3">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reports - Pharmacy Management System</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="sidebar">
+    <div class="logo">💊 Medi<span>Care</span></div>
+    <a href="dashboard.html">🏠 Dashboard</a>
+    <a href="medicines.html">💉 Medicines</a>
+    <a href="billing.html">🧾 Billing</a>
+    <a href="suppliers.html">🚚 Suppliers</a>
+    <a href="prescriptions.html">📋 Prescriptions</a>
+    <a href="reports.html" class="active">📊 Reports</a>
+    <a href="index.html" class="logout">🚪 Logout</a>
+  </div>
+
+  <div class="main">
+    <div class="topbar">
+      <div>
+        <h1>Reports</h1>
+        <p>Sales and stock reports</p>
+      </div>
+      <button onclick="window.print()" style="margin-top:0;">🖨️ Print Report</button>
+    </div>
+
+    <div class="card">
+      <h2>📈 Monthly Sales</h2>
+      <table id="monthTable">
+        <tr>
+          <th>Month</th>
+          <th>Total Bills</th>
+          <th>Total Sales</th>
+        </tr>
+        <tr>
+          <td>August 2026</td>
+          <td>310</td>
+          <td>Rs 62,000</td>
+        </tr>
+        <tr>
+          <td>September 2026</td>
+          <td>295</td>
+          <td>Rs 58,500</td>
+        </tr>
+        <tr>
+          <td>October 2026</td>
+          <td>340</td>
+          <td>Rs 71,200</td>
+        </tr>
+        <tr>
+          <td>November 2026</td>
+          <td>150</td>
+          <td>Rs 32,400</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="row">
+      <div class="card">
+        <h2>🏆 Top Selling Medicines</h2>
+        <table id="topTable">
+          <tr>
+            <th>Medicine</th>
+            <th>Units Sold</th>
+          </tr>
+          <tr>
+            <td>Paracetamol 500mg</td>
+            <td>520</td>
+          </tr>
+          <tr>
+            <td>Cetirizine 10mg</td>
+            <td>310</td>
+          </tr>
+          <tr>
+            <td>Cough Syrup</td>
+            <td>180</td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="card">
+        <h2>⏰ Expiry Report</h2>
+        <table id="expTable">
+          <tr>
+            <th>Medicine</th>
+            <th>Expiry</th>
+            <th>Status</th>
+          </tr>
+          <tr>
+            <td>Amoxicillin 250mg</td>
+            <td>2026-12-01</td>
+            <td><span class="badge soon">Expiring Soon</span></td>
+          </tr>
+          <tr>
+            <td>Cough Syrup</td>
+            <td>2026-12-10</td>
+            <td><span class="badge soon">Expiring Soon</span></td>
+          </tr>
+          <tr>
+            <td>Vitamin C</td>
+            <td>2027-03-20</td>
+            <td><span class="badge ok">OK</span></td>
+          </tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

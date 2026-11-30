@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#FFF3E3">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard - Pharmacy Management System</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="sidebar">
+    <div class="logo">💊 Medi<span>Care</span></div>
+    <a href="dashboard.html" class="active">🏠 Dashboard</a>
+    <a href="medicines.html">💉 Medicines</a>
+    <a href="billing.html">🧾 Billing</a>
+    <a href="suppliers.html">🚚 Suppliers</a>
+    <a href="prescriptions.html">📋 Prescriptions</a>
+    <a href="reports.html">📊 Reports</a>
+    <a href="index.html" class="logout">🚪 Logout</a>
+  </div>
+
+  <div class="main">
+    <div class="topbar">
+      <div>
+        <h1>Dashboard</h1>
+        <p>Overview of your pharmacy</p>
+      </div>
+      <div class="user" id="userBadge">👤 Admin</div>
+    </div>
+
+    <div class="hero" id="hero"></div>
+
+    <div class="stats">
+      <div class="stat">
+        <div class="icon">💊</div>
+        <p>Total Medicines</p>
+        <h3 id="sMeds">0</h3>
+      </div>
+      <div class="stat blue">
+        <div class="icon">💰</div>
+        <p>Total Sales</p>
+        <h3 id="sSales">0</h3>
+      </div>
+      <div class="stat purple">
+        <div class="icon">🚚</div>
+        <p>Suppliers</p>
+        <h3 id="sSup">0</h3>
+      </div>
+      <div class="stat red">
+        <div class="icon">⚠️</div>
+        <p>Low Stock</p>
+        <h3 id="sLow">0</h3>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="card">
+        <h2>🔔 Notifications</h2>
+        <div id="notes"></div>
+      </div>
+
+      <div class="card">
+        <h2>🧾 Recent Sales</h2>
+        <table id="recentTable">
+          <tr>
+            <th>Invoice</th>
+            <th>Customer</th>
+            <th>Date</th>
+            <th>Amount</th>
+          </tr>
+          <tr>
+            <td>INV001</td>
+            <td>Rahul Sharma</td>
+            <td>2026-11-14</td>
+            <td>Rs 250</td>
+          </tr>
+          <tr>
+            <td>INV002</td>
+            <td>Priya Verma</td>
+            <td>2026-11-14</td>
+            <td>Rs 480</td>
+          </tr>
+          <tr>
+            <td>INV003</td>
+            <td>Amit Kumar</td>
+            <td>2026-11-13</td>
+            <td>Rs 120</td>
+          </tr>
+          <tr>
+            <td>INV004</td>
+            <td>Sneha Patel</td>
+            <td>2026-11-13</td>
+            <td>Rs 340</td>
+          </tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
